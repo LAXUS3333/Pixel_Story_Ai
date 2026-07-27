@@ -1,0 +1,8 @@
+{
+  "name": "PixelStory Reels",
+  "description": "Turn your stories into viral-style short videos with retro pixel aesthetics, AI-narrated audio, and gameplay backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

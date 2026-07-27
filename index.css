@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* CRT Scanlines Overlay */
+  .crt-scanlines {
+    background: linear-gradient(
+      rgba(18, 16, 16, 0) 50%,
+      rgba(0, 0, 0, 0.35) 50%
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+  }
+
+  /* Retro CRT Screen Flicker */
+  .crt-flicker {
+    animation: crtFlicker 0.15s infinite;
+  }
+
+  /* Pixelated Box Shadows */
+  .pixel-shadow {
+    box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.8);
+  }
+
+  .pixel-shadow-green {
+    box-shadow: 6px 6px 0px 0px #4ade80;
+  }
+
+  .pixel-shadow-pink {
+    box-shadow: 6px 6px 0px 0px #f472b6;
+  }
+
+  .pixel-shadow-yellow {
+    box-shadow: 6px 6px 0px 0px #facc15;
+  }
+
+  .pixel-shadow-cyan {
+    box-shadow: 6px 6px 0px 0px #38bdf8;
+  }
+
+  /* Pixel Outline Text */
+  .pixel-text-stroke {
+    text-shadow: 
+      3px 3px 0 #000,
+      -2px -2px 0 #000,
+      2px -2px 0 #000,
+      -2px 2px 0 #000,
+      0px 3px 0 #000,
+      3px 0px 0 #000,
+      0px -2px 0 #000,
+      -2px 0px 0 #000;
+  }
+
+  .pixel-text-glow {
+    text-shadow: 0 0 8px rgba(74, 222, 128, 0.7), 2px 2px 0 #000;
+  }
+
+  .pixel-text-glow-pink {
+    text-shadow: 0 0 8px rgba(244, 114, 182, 0.7), 2px 2px 0 #000;
+  }
+}
+
+@keyframes crtFlicker {
+  0% { opacity: 0.98; }
+  50% { opacity: 1; }
+  100% { opacity: 0.99; }
+}
+
+@keyframes pixelPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.animate-pixel-pulse {
+  animation: pixelPulse 1.5s infinite ease-in-out;
+}
+
+/* Retro Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+  border-left: 2px solid #374151;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4ade80;
+  border: 2px solid #111827;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f472b6;
+}
